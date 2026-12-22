@@ -23,7 +23,7 @@ An AI-powered music recommendation system developed using Python that provides p
 
 ## 📂 Project Structure
 
-```text
+
 AI-Music-Recommendation-System/
 │
 ├── dataset/
@@ -32,16 +32,15 @@ AI-Music-Recommendation-System/
 ├── app.py
 ├── requirements.txt
 └── README.md
-```
 
-*Adjust the structure according to your actual project files.*
+
 
 ## ⚙️ Installation and Setup
 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/AI-Music-Recommendation-System.git
+git clone https://github.com/ft-priyanshu/AI-Music-Recommendation-System.git
 ```
 
 2. Navigate to the project directory:
@@ -77,8 +76,8 @@ The main objective is to improve music discovery by analyzing song characteristi
 
 **Priyanshu Sadawarti**
 
-GitHub: [Your GitHub Profile](https://github.com/ft-priyanshu)
+GitHub: https://github.com/ft-priyanshu
 
-##  License
+## License
 
 This project is developed for educational and learning purposes.
