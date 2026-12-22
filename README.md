@@ -1,10 +1,8 @@
 # AI-Music-Recommendation-System
 An AI-based music recommendation system built using Python, TensorFlow, Scikit-learn, Pandas, NumPy, Librosa, and Spotify API. It analyzes music features and user preferences to recommend similar songs, providing a personalized music discovery experience through machine learning techniques.
-#  AI-Based Music Recommendation System
 
-An AI-powered music recommendation system developed using Python that provides personalized song recommendations based on music features and user preferences.
 
-## 🚀 Features
+##  Features
 
 - Personalized music recommendations.
 - Song similarity analysis.
@@ -13,7 +11,7 @@ An AI-powered music recommendation system developed using Python that provides p
 - Spotify API integration.
 - Machine learning-based recommendation techniques.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Language:** Python
 - **Machine Learning:** TensorFlow, Scikit-learn
@@ -21,9 +19,10 @@ An AI-powered music recommendation system developed using Python that provides p
 - **Audio Processing:** Librosa
 - **API:** Spotify API
 
-## 📂 Project Structure
+##  Project Structure
 
 
+```text
 AI-Music-Recommendation-System/
 │
 ├── dataset/
@@ -32,10 +31,11 @@ AI-Music-Recommendation-System/
 ├── app.py
 ├── requirements.txt
 └── README.md
+```
 
 
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 1. Clone the repository:
 
